@@ -1,17 +1,17 @@
 
 <div align="center">
 
-<!-- ═══════════════ 01. BINARY MATRIX HERO ═══════════════ -->
+<!-- ═══════════════════════════════════════════ -->
+<!-- 01 // CRIMSON MATRIX HEADER WITH EMBEDDED TEXT -->
+<!-- ═══════════════════════════════════════════ -->
 
-<img width="100%" src="https://raw.githubusercontent.com/gokulrajed/gokulrajed/main/assets/crimson-matrix.webp" alt="Crimson Binary Matrix Background"/>
+<img width="100%" src="https://raw.githubusercontent.com/gokulrajed/gokulrajed/main/assets/crimson-matrix-header.png" alt="Gokul Raj E.D. Crimson Matrix Header"/>
 
 <br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=5&color=0:300000,50:FF1744,100:300000" alt="Crimson Divider"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=5&color=0:300000,50:FF1744,100:300000"/>
 
-# <span style="color:#FF1744;">GOKUL RAJ E.D.</span>
-
-### `FULL STACK DEVELOPER` // `AI EXPLORER`
+<br/>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2200&pause=800&color=FF1744&center=true&vCenter=true&width=900&lines=%E2%9A%A1+WELCOME+TO+MY+DIGITAL+UNIVERSE;%3E+CODE.+CREATE.+INNOVATE.;%3E+BUILDING+THE+FUTURE+WITH+TECHNOLOGY;%3E+EXPLORING+AI+%26+EMERGING+TECH" alt="Typing Animation"/>
 
@@ -27,7 +27,9 @@
 
 ---
 
-<!-- ═══════════════ 02. DEVELOPER IDENTITY ═══════════════ -->
+<!-- ═══════════════════════════════════════════ -->
+<!-- 02 // DEVELOPER IDENTITY -->
+<!-- ═══════════════════════════════════════════ -->
 
 <div align="center">
 
@@ -56,7 +58,9 @@
 
 ---
 
-<!-- ═══════════════ 03. TECHNOLOGY CORE ═══════════════ -->
+<!-- ═══════════════════════════════════════════ -->
+<!-- 03 // TECHNOLOGY CORE -->
+<!-- ═══════════════════════════════════════════ -->
 
 <div align="center">
 
@@ -83,13 +87,17 @@
 
 ---
 
-<!-- ═══════════════ 04. GITHUB PERFORMANCE ═══════════════ -->
+<!-- ═══════════════════════════════════════════ -->
+<!-- 04 // GITHUB PERFORMANCE -->
+<!-- ═══════════════════════════════════════════ -->
 
 <div align="center">
 
 ## 📊 03 // GITHUB PERFORMANCE
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:300000,50:FF1744,100:300000"/>
+
+<br/>
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=gokulrajed&show_icons=true&hide_border=true&bg_color=0D0000&title_color=FF1744&text_color=FFFFFF&icon_color=FF4D6D&ring_color=FF1744" alt="GitHub Stats"/>
 
@@ -103,7 +111,9 @@
 
 ---
 
-<!-- ═══════════════ 05. CONTRIBUTION MATRIX ═══════════════ -->
+<!-- ═══════════════════════════════════════════ -->
+<!-- 05 // CONTRIBUTION MATRIX -->
+<!-- ═══════════════════════════════════════════ -->
 
 <div align="center">
 
@@ -111,9 +121,11 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:300000,50:FF1744,100:300000"/>
 
+<br/>
+
 <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=gokulrajed&bg_color=0D0000&color=FF1744&line=FF1744&point=FFFFFF&area=true&hide_border=true" alt="Contribution Activity Graph"/>
 
-<br/>
+<br/><br/>
 
 <img width="100%" src="https://raw.githubusercontent.com/gokulrajed/gokulrajed/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation"/>
 
@@ -121,7 +133,9 @@
 
 ---
 
-<!-- ═══════════════ 06. DEVELOPER MISSION ═══════════════ -->
+<!-- ═══════════════════════════════════════════ -->
+<!-- 06 // DEVELOPER MISSION -->
+<!-- ═══════════════════════════════════════════ -->
 
 <div align="center">
 
@@ -149,13 +163,17 @@
 
 ---
 
-<!-- ═══════════════ 07. ESTABLISH CONNECTION ═══════════════ -->
+<!-- ═══════════════════════════════════════════ -->
+<!-- 07 // ESTABLISH CONNECTION -->
+<!-- ═══════════════════════════════════════════ -->
 
 <div align="center">
 
 ## 🌐 06 // ESTABLISH CONNECTION
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:300000,50:FF1744,100:300000"/>
+
+<br/>
 
 <a href="https://github.com/gokulrajed">
 <img src="https://img.shields.io/badge/GITHUB-080000?style=for-the-badge&logo=github&logoColor=FFFFFF"/>
@@ -177,7 +195,9 @@
 
 ---
 
-<!-- ═══════════════ 08. SYSTEM TERMINAL ═══════════════ -->
+<!-- ═══════════════════════════════════════════ -->
+<!-- 08 // SYSTEM TERMINAL -->
+<!-- ═══════════════════════════════════════════ -->
 
 <div align="center">
 
@@ -185,11 +205,15 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:300000,50:FF1744,100:300000"/>
 
+<br/>
+
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2500&pause=1000&color=FF1744&center=true&vCenter=true&width=800&lines=%3E+INITIALIZING+CREATIVE+MIND...;%3E+LOADING+NEW+IDEAS...;%3E+SYSTEM+READY.;%3E+LET'S+BUILD+SOMETHING+AMAZING." alt="Terminal Animation"/>
 
 <br/><br/>
 
 ### ⚡ CODE IS THE TOOL. INNOVATION IS THE GOAL.
+
+<br/>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:080000,40:550000,75:B00020,100:FF1744"/>
 
