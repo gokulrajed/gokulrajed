@@ -1,179 +1,260 @@
 
+<!-- ====================================================== -->
+<!-- CRIMSON NEXUS // ELITE DEVELOPER PROFILE               -->
+<!-- BLACK / CRIMSON / WHITE                                -->
+<!-- ====================================================== -->
+
+<!-- 01 // ANIMATED GRAPHICAL HERO -->
+
 <div align="center">
 
-<!-- ═══════════════════════════════════════════ -->
-<!-- 01 // CRIMSON MATRIX HEADER WITH EMBEDDED TEXT -->
-<!-- ═══════════════════════════════════════════ -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=300&color=0:050000,20:240000,45:700014,75:D00032,100:FF1744&text=GOKUL%20RAJ%20E.D.&fontColor=FFFFFF&fontSize=58&fontAlignY=42&desc=THE%20DIGITAL%20ARCHITECT%20%7C%20FULL%20STACK%20DEVELOPER&descSize=18&descAlignY=65&descFontColor=000000&stroke=FF1744&strokeWidth=2&animation=fadeIn"/>
 
-<img width="100%" src="https://raw.githubusercontent.com/gokulrajed/gokulrajed/main/assets/crimson-matrix-header.png" alt="Gokul Raj E.D. Crimson Matrix Header"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=21&duration=2200&pause=800&color=FF1744&center=true&vCenter=true&width=850&height=55&lines=ENGINEERING+THE+FUTURE.;BUILDING+BEYOND+BOUNDARIES.;ARTIFICIAL+INTELLIGENCE+EXPLORER.;TURNING+IDEAS+INTO+REALITY."/>
 
 <br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=5&color=0:300000,50:FF1744,100:300000"/>
-
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2200&pause=800&color=FF1744&center=true&vCenter=true&width=900&lines=%E2%9A%A1+WELCOME+TO+MY+DIGITAL+UNIVERSE;%3E+CODE.+CREATE.+INNOVATE.;%3E+BUILDING+THE+FUTURE+WITH+TECHNOLOGY;%3E+EXPLORING+AI+%26+EMERGING+TECH" alt="Typing Animation"/>
-
-<br/><br/>
 
 <img src="https://img.shields.io/badge/SYSTEM-ONLINE-080000?style=for-the-badge&labelColor=080000&color=FF1744"/>
-<img src="https://img.shields.io/badge/CORE-CRIMSON-080000?style=for-the-badge&labelColor=080000&color=B00020"/>
-<img src="https://img.shields.io/badge/MISSION-INNOVATE-080000?style=for-the-badge&labelColor=080000&color=8B0000"/>
+<img src="https://img.shields.io/badge/IDENTITY-ENGINEER-080000?style=for-the-badge&labelColor=080000&color=B00032"/>
+<img src="https://img.shields.io/badge/MODE-INNOVATION-080000?style=for-the-badge&labelColor=080000&color=8B0000"/>
 
 <br/><br/>
+
+<a href="https://github.com/gokulrajed">
+<img src="https://img.shields.io/badge/EXPLORE%20MY%20UNIVERSE-FF1744?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<sub>INDEPENDENT THINKING • INTELLIGENT ENGINEERING • INFINITE CURIOSITY</sub>
 
 </div>
 
 ---
 
-<!-- ═══════════════════════════════════════════ -->
 <!-- 02 // DEVELOPER IDENTITY -->
-<!-- ═══════════════════════════════════════════ -->
 
 <div align="center">
 
-## 🩸 01 // DEVELOPER IDENTITY
+## ◈ 01 — BEHIND THE CODE
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:300000,50:FF1744,100:300000"/>
+<img src="https://img.shields.io/badge/IDENTITY-01%20%2F%20DEVELOPER-080000?style=flat-square&color=FF1744"/>
 
 </div>
 
-```text
-┌──────────────────────────────────────────────────────────────┐
-│                                                              │
-│   NAME       : GOKUL RAJ E.D.                                │
-│   ROLE       : FULL STACK DEVELOPER                          │
-│   INTEREST   : ARTIFICIAL INTELLIGENCE                       │
-│   MINDSET    : LEARN | BUILD | INNOVATE                      │
-│   STATUS     : CONSTANTLY EVOLVING                           │
-│                                                              │
-└──────────────────────────────────────────────────────────────┘
+<table>
+<tr>
+<td width="58%" valign="top">
+
+### `> WHOAMI`
+
+I'm **Gokul Raj E.D.**, a developer passionate about technology, creative problem-solving, and building meaningful digital experiences.
+
+I enjoy exploring new technologies, experimenting with ideas, and transforming concepts into practical solutions.
+
+**My philosophy:**
+
+> Don't just follow technology. Explore it. Understand it. Create with it.
+
+- Exploring Full Stack Development.
+- Interested in Artificial Intelligence.
+- Learning emerging technologies.
+- Building creative digital projects.
+- Constantly improving my skills.
+
+</td>
+<td width="42%" valign="top">
+
+### `> DEVELOPER.SYS`
+
+```yaml
+name: Gokul Raj E.D.
+role: Full Stack Developer
+
+interests:
+  - Artificial Intelligence
+  - Web Development
+  - Innovation
+  - Technology
+
+mindset:
+  - Think
+  - Build
+  - Evolve
+
+mission: Create the extraordinary
+status: Always Learning
 ```
 
-- 🔭 Exploring Full Stack Development and Artificial Intelligence.
-- 🌱 Learning new technologies and improving my development skills.
-- ⚡ Interested in building creative and meaningful digital experiences.
-- 🎯 Focused on continuous learning, innovation, and problem-solving.
+</td>
+</tr>
+</table>
 
 ---
 
-<!-- ═══════════════════════════════════════════ -->
-<!-- 03 // TECHNOLOGY CORE -->
-<!-- ═══════════════════════════════════════════ -->
+<!-- 03 // TECHNOLOGY ECOSYSTEM -->
 
 <div align="center">
 
-## ⚙️ 02 // TECHNOLOGY CORE
+## ◈ 02 — TECHNOLOGY ECOSYSTEM
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:300000,50:FF1744,100:300000"/>
-
-### 💻 PROGRAMMING LANGUAGES
-
-<img src="https://skillicons.dev/icons?i=python,c,java&theme=dark" alt="Programming Languages"/>
-
-### 🌐 DEVELOPMENT TOOLS
-
-<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,git,github,vscode&theme=dark" alt="Development Tools"/>
-
-### 🧠 AREAS OF INTEREST
-
-<img src="https://img.shields.io/badge/AI-ARTIFICIAL%20INTELLIGENCE-8B0000?style=for-the-badge&logo=openai&logoColor=white"/>
-<img src="https://img.shields.io/badge/ML-MACHINE%20LEARNING-B00020?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/IoT-INTERNET%20OF%20THINGS-FF1744?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/CLOUD-COMPUTING-8B0000?style=for-the-badge"/>
-
-</div>
-
----
-
-<!-- ═══════════════════════════════════════════ -->
-<!-- 04 // GITHUB PERFORMANCE -->
-<!-- ═══════════════════════════════════════════ -->
-
-<div align="center">
-
-## 📊 03 // GITHUB PERFORMANCE
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:300000,50:FF1744,100:300000"/>
-
-<br/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=gokulrajed&show_icons=true&hide_border=true&bg_color=0D0000&title_color=FF1744&text_color=FFFFFF&icon_color=FF4D6D&ring_color=FF1744" alt="GitHub Stats"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gokulrajed&layout=compact&hide_border=true&bg_color=0D0000&title_color=FF1744&text_color=FFFFFF" alt="Top Languages"/>
+<img src="https://img.shields.io/badge/ARSENAL-02%20%2F%20TECHNOLOGY-080000?style=flat-square&color=FF1744"/>
 
 <br/><br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=gokulrajed&theme=dark&hide_border=true&background=0D0000&ring=FF1744&fire=FF1744&currStreakLabel=FF1744&sideLabels=FFFFFF&dates=AAAAAA" alt="GitHub Streak"/>
+### `01 // PROGRAMMING LANGUAGES`
 
-</div>
-
----
-
-<!-- ═══════════════════════════════════════════ -->
-<!-- 05 // CONTRIBUTION MATRIX -->
-<!-- ═══════════════════════════════════════════ -->
-
-<div align="center">
-
-## 🔥 04 // CONTRIBUTION MATRIX
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:300000,50:FF1744,100:300000"/>
-
-<br/>
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=gokulrajed&bg_color=0D0000&color=FF1744&line=FF1744&point=FFFFFF&area=true&hide_border=true" alt="Contribution Activity Graph"/>
+<img src="https://skillicons.dev/icons?i=python,c,java&theme=dark"/>
 
 <br/><br/>
 
-<img width="100%" src="https://raw.githubusercontent.com/gokulrajed/gokulrajed/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation"/>
+### `02 // WEB DEVELOPMENT`
 
-</div>
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs&theme=dark"/>
 
----
+<br/><br/>
 
-<!-- ═══════════════════════════════════════════ -->
-<!-- 06 // DEVELOPER MISSION -->
-<!-- ═══════════════════════════════════════════ -->
+### `03 // DEVELOPER TOOLS`
 
-<div align="center">
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark"/>
 
-## 🚀 05 // DEVELOPER MISSION
+<br/><br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:300000,50:FF1744,100:300000"/>
+### `04 // FRONTIER TECHNOLOGIES`
 
-</div>
-
-```text
-  [01]  EXPLORE      → Discover new technologies.
-  [02]  LEARN        → Strengthen technical knowledge.
-  [03]  CREATE       → Turn ideas into real projects.
-  [04]  INNOVATE     → Find creative solutions.
-  [05]  EVOLVE       → Improve every single day.
-```
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/THINK-BEYOND-080000?style=for-the-badge&labelColor=080000&color=8B0000"/>
-<img src="https://img.shields.io/badge/BUILD-WITH%20PURPOSE-080000?style=for-the-badge&labelColor=080000&color=B00020"/>
-<img src="https://img.shields.io/badge/NEVER-STOP%20LEARNING-080000?style=for-the-badge&labelColor=080000&color=FF1744"/>
-
-</div>
-
----
-
-<!-- ═══════════════════════════════════════════ -->
-<!-- 07 // ESTABLISH CONNECTION -->
-<!-- ═══════════════════════════════════════════ -->
-
-<div align="center">
-
-## 🌐 06 // ESTABLISH CONNECTION
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:300000,50:FF1744,100:300000"/>
+<img src="https://img.shields.io/badge/ARTIFICIAL_INTELLIGENCE-100008?style=for-the-badge&logo=openai&logoColor=FF1744"/>
+<img src="https://img.shields.io/badge/MACHINE_LEARNING-100008?style=for-the-badge&logo=python&logoColor=FF1744"/>
 
 <br/>
+
+<img src="https://img.shields.io/badge/INTERNET_OF_THINGS-100008?style=for-the-badge&logo=arduino&logoColor=FF1744"/>
+<img src="https://img.shields.io/badge/CLOUD_COMPUTING-100008?style=for-the-badge&logo=icloud&logoColor=FF1744"/>
+
+</div>
+
+---
+
+<!-- 04 // GITHUB COMMAND CENTER -->
+
+<div align="center">
+
+## ◈ 03 — GITHUB COMMAND CENTER
+
+<img src="https://img.shields.io/badge/ANALYTICS-03%20%2F%20PERFORMANCE-080000?style=flat-square&color=FF1744"/>
+
+<br/><br/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=gokulrajed&show_icons=true&hide_border=true&bg_color=080000&title_color=FF1744&text_color=FFFFFF&icon_color=FF1744&ring_color=FF1744"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gokulrajed&layout=compact&hide_border=true&bg_color=080000&title_color=FF1744&text_color=FFFFFF"/>
+
+<br/><br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=gokulrajed&theme=dark&hide_border=true&background=080000&ring=FF1744&fire=FF1744&currStreakLabel=FF1744&sideLabels=FFFFFF&dates=AAAAAA"/>
+
+</div>
+
+---
+
+<!-- 05 // CONTRIBUTION INTELLIGENCE -->
+
+<div align="center">
+
+## ◈ 04 — CONTRIBUTION INTELLIGENCE
+
+<img src="https://img.shields.io/badge/ACTIVITY-04%20%2F%20CONSISTENCY-080000?style=flat-square&color=FF1744"/>
+
+<br/><br/>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=gokulrajed&bg_color=080000&color=FF1744&line=FF1744&point=FFFFFF&area=true&hide_border=true&custom_title=CONTRIBUTION%20ACTIVITY"/>
+
+<br/><br/>
+
+### `// CONTRIBUTION SNAKE`
+
+<img width="100%" src="https://raw.githubusercontent.com/gokulrajed/gokulrajed/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake"/>
+
+</div>
+
+---
+
+<!-- 06 // DEVELOPER EVOLUTION -->
+
+<div align="center">
+
+## ◈ 05 — DEVELOPER EVOLUTION
+
+<img src="https://img.shields.io/badge/ROADMAP-05%20%2F%20EVOLUTION-080000?style=flat-square&color=FF1744"/>
+
+</div>
+
+<table>
+<tr>
+<td align="center" width="20%">
+
+### 01
+
+**DISCOVER**
+
+<sub>Explore ideas</sub>
+
+</td>
+<td align="center" width="20%">
+
+### 02
+
+**LEARN**
+
+<sub>Gain knowledge</sub>
+
+</td>
+<td align="center" width="20%">
+
+### 03
+
+**BUILD**
+
+<sub>Create projects</sub>
+
+</td>
+<td align="center" width="20%">
+
+### 04
+
+**INNOVATE**
+
+<sub>Think differently</sub>
+
+</td>
+<td align="center" width="20%">
+
+### 05
+
+**EVOLVE**
+
+<sub>Improve constantly</sub>
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=17&duration=2200&pause=800&color=FF1744&center=true&vCenter=true&width=750&lines=LEARN+WITHOUT+LIMITS.;CREATE+WITHOUT+FEAR.;INNOVATE+WITHOUT+BOUNDARIES.;THE+JOURNEY+NEVER+ENDS."/>
+
+</div>
+
+---
+
+<!-- 07 // CONNECTION NETWORK -->
+
+<div align="center">
+
+## ◈ 06 — CONNECTION NETWORK
+
+<img src="https://img.shields.io/badge/NETWORK-06%20%2F%20CONNECT-080000?style=flat-square&color=FF1744"/>
+
+<br/><br/>
 
 <a href="https://github.com/gokulrajed">
 <img src="https://img.shields.io/badge/GITHUB-080000?style=for-the-badge&logo=github&logoColor=FFFFFF"/>
@@ -184,37 +265,43 @@
 </a>
 
 <a href="mailto:gokulrajdeepaed@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-B00020?style=for-the-badge&logo=gmail&logoColor=FFFFFF"/>
+<img src="https://img.shields.io/badge/EMAIL-B00032?style=for-the-badge&logo=gmail&logoColor=FFFFFF"/>
 </a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=gokulrajed&label=PROFILE+VISITORS&color=FF1744&style=for-the-badge" alt="Profile Visitors"/>
+<img src="https://komarev.com/ghpvc/?username=gokulrajed&label=PROFILE%20VISITORS&color=FF1744&style=for-the-badge"/>
 
 </div>
 
 ---
 
-<!-- ═══════════════════════════════════════════ -->
-<!-- 08 // SYSTEM TERMINAL -->
-<!-- ═══════════════════════════════════════════ -->
+<!-- 08 // FINAL TRANSMISSION -->
 
 <div align="center">
 
-## 🖥️ 07 // SYSTEM TERMINAL
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:300000,50:FF1744,100:300000"/>
+## ◈ 07 — FINAL TRANSMISSION
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2500&pause=1000&color=FF1744&center=true&vCenter=true&width=800&lines=%3E+INITIALIZING+CREATIVE+MIND...;%3E+LOADING+NEW+IDEAS...;%3E+SYSTEM+READY.;%3E+LET'S+BUILD+SOMETHING+AMAZING." alt="Terminal Animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&duration=2500&pause=900&color=FF1744&center=true&vCenter=true&width=800&lines=%3E+THINK+BEYOND+LIMITS.;%3E+ENGINEER+NEW+POSSIBILITIES.;%3E+TURN+VISION+INTO+REALITY.;%3E+THE+NEXT+CHAPTER+STARTS+NOW."/>
 
 <br/><br/>
 
-### ⚡ CODE IS THE TOOL. INNOVATION IS THE GOAL.
+<img src="https://img.shields.io/badge/THINK-DIFFERENTLY-080000?style=for-the-badge&color=8B0000"/>
+<img src="https://img.shields.io/badge/BUILD-INTELLIGENTLY-080000?style=for-the-badge&color=B00032"/>
+<img src="https://img.shields.io/badge/EVOLVE-ENDLESSLY-080000?style=for-the-badge&color=FF1744"/>
 
-<br/>
+<br/><br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:080000,40:550000,75:B00020,100:FF1744"/>
+### `GREAT IDEAS DESERVE GREAT EXECUTION.`
+
+<sub>DESIGNED THROUGH CURIOSITY. BUILT THROUGH CODE.</sub>
+
+<br/><br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:080000,50:700014,100:FF1744"/>
+
+<sub>GOKUL RAJ E.D. © 2026 // END OF TRANSMISSION</sub>
 
 </div>
