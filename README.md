@@ -1,21 +1,25 @@
 
 <!-- ====================================================== -->
 <!-- CRIMSON NEXUS // ELITE DEVELOPER PROFILE               -->
-<!-- BLACK / CRIMSON / WHITE                                -->
+<!-- WHITE / CRIMSON / BLACK                                -->
 <!-- ====================================================== -->
 
 <!-- 01 // ANIMATED GRAPHICAL HERO -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=300&color=0:050000,20:240000,45:700014,75:D00032,100:FF1744&text=GOKUL%20RAJ%20E.D.&fontColor=FFFFFF&fontSize=58&fontAlignY=42&desc=THE%20DIGITAL%20ARCHITECT%20%7C%20FULL%20STACK%20DEVELOPER&descSize=18&descAlignY=65&descFontColor=000000&stroke=FF1744&strokeWidth=2&animation=fadeIn"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=21&duration=2200&pause=800&color=FF1744&center=true&vCenter=true&width=850&height=55&lines=ENGINEERING+THE+FUTURE.;BUILDING+BEYOND+BOUNDARIES.;ARTIFICIAL+INTELLIGENCE+EXPLORER.;TURNING+IDEAS+INTO+REALITY."/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=320&color=0:050000,20:240000,45:700014,75:D00032,100:FF1744&text=GOKUL%20RAJ%20E.D.&fontColor=FFFFFF&fontSize=62&fontAlignY=35&desc=THE%20DIGITAL%20ARCHITECT&descSize=25&descColor=FF1744&descAlignY=55&stroke=FF1744&strokeWidth=2&animation=fadeIn"/>
 
 <br/>
 
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=900&size=27&duration=2500&pause=1000&color=FF1744&center=true&vCenter=true&width=900&height=65&lines=THE+DIGITAL+ARCHITECT.;FULL+STACK+DEVELOPER." />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=16&duration=2200&pause=700&color=FFFFFF&center=true&vCenter=true&width=850&height=40&lines=ENGINEERING+THE+FUTURE.;BUILDING+BEYOND+BOUNDARIES.;ARTIFICIAL+INTELLIGENCE+EXPLORER.;TURNING+IDEAS+INTO+REALITY."/>
+
+<br/><br/>
+
 <img src="https://img.shields.io/badge/SYSTEM-ONLINE-080000?style=for-the-badge&labelColor=080000&color=FF1744"/>
-<img src="https://img.shields.io/badge/IDENTITY-ENGINEER-080000?style=for-the-badge&labelColor=080000&color=B00032"/>
+<img src="https://img.shields.io/badge/IDENTITY-ARCHITECT-080000?style=for-the-badge&labelColor=080000&color=B00032"/>
 <img src="https://img.shields.io/badge/MODE-INNOVATION-080000?style=for-the-badge&labelColor=080000&color=8B0000"/>
 
 <br/><br/>
@@ -38,7 +42,7 @@
 
 ## ◈ 01 — BEHIND THE CODE
 
-<img src="https://img.shields.io/badge/IDENTITY-01%20%2F%20DEVELOPER-080000?style=flat-square&color=FF1744"/>
+<img src="https://img.shields.io/badge/IDENTITY-01%20%2F%20DEVELOPER-080000?style=flat-square&labelColor=080000&color=FF1744"/>
 
 </div>
 
@@ -63,13 +67,19 @@ I enjoy exploring new technologies, experimenting with ideas, and transforming c
 - Constantly improving my skills.
 
 </td>
+
 <td width="42%" valign="top">
 
 ### `> DEVELOPER.SYS`
 
 ```yaml
 name: Gokul Raj E.D.
+
 role: Full Stack Developer
+
+identity:
+  - The Digital Architect
+  - Full Stack Developer
 
 interests:
   - Artificial Intelligence
@@ -83,6 +93,7 @@ mindset:
   - Evolve
 
 mission: Create the extraordinary
+
 status: Always Learning
 ```
 
@@ -98,7 +109,7 @@ status: Always Learning
 
 ## ◈ 02 — TECHNOLOGY ECOSYSTEM
 
-<img src="https://img.shields.io/badge/ARSENAL-02%20%2F%20TECHNOLOGY-080000?style=flat-square&color=FF1744"/>
+<img src="https://img.shields.io/badge/ARSENAL-02%20%2F%20TECHNOLOGY-080000?style=flat-square&labelColor=080000&color=FF1744"/>
 
 <br/><br/>
 
@@ -123,11 +134,11 @@ status: Always Learning
 ### `04 // FRONTIER TECHNOLOGIES`
 
 <img src="https://img.shields.io/badge/ARTIFICIAL_INTELLIGENCE-100008?style=for-the-badge&logo=openai&logoColor=FF1744"/>
+
 <img src="https://img.shields.io/badge/MACHINE_LEARNING-100008?style=for-the-badge&logo=python&logoColor=FF1744"/>
 
-<br/>
-
 <img src="https://img.shields.io/badge/INTERNET_OF_THINGS-100008?style=for-the-badge&logo=arduino&logoColor=FF1744"/>
+
 <img src="https://img.shields.io/badge/CLOUD_COMPUTING-100008?style=for-the-badge&logo=icloud&logoColor=FF1744"/>
 
 </div>
@@ -140,17 +151,21 @@ status: Always Learning
 
 ## ◈ 03 — GITHUB COMMAND CENTER
 
-<img src="https://img.shields.io/badge/ANALYTICS-03%20%2F%20PERFORMANCE-080000?style=flat-square&color=FF1744"/>
+<img src="https://img.shields.io/badge/ANALYTICS-03%20%2F%20PERFORMANCE-080000?style=flat-square&labelColor=080000&color=FF1744"/>
 
 <br/><br/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=gokulrajed&show_icons=true&hide_border=true&bg_color=080000&title_color=FF1744&text_color=FFFFFF&icon_color=FF1744&ring_color=FF1744"/>
+<!-- GITHUB STATISTICS -->
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gokulrajed&layout=compact&hide_border=true&bg_color=080000&title_color=FF1744&text_color=FFFFFF"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=gokulrajed&show_icons=true&hide_border=true&bg_color=FFFFFF&title_color=DC143C&text_color=333333&icon_color=DC143C&ring_color=DC143C"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gokulrajed&layout=compact&hide_border=true&bg_color=FFFFFF&title_color=DC143C&text_color=333333"/>
 
 <br/><br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=gokulrajed&theme=dark&hide_border=true&background=080000&ring=FF1744&fire=FF1744&currStreakLabel=FF1744&sideLabels=FFFFFF&dates=AAAAAA"/>
+<!-- CRIMSON STREAK STATISTICS -->
+
+<img width="85%" src="https://streak-stats.demolab.com?user=gokulrajed&hide_border=true&background=FFFFFF&ring=DC143C&fire=B00020&currStreakLabel=DC143C&sideLabels=B00020&currStreakNum=8B0000&sideNums=8B0000&dates=555555&stroke=DC143C"/>
 
 </div>
 
@@ -162,17 +177,25 @@ status: Always Learning
 
 ## ◈ 04 — CONTRIBUTION INTELLIGENCE
 
-<img src="https://img.shields.io/badge/ACTIVITY-04%20%2F%20CONSISTENCY-080000?style=flat-square&color=FF1744"/>
+<img src="https://img.shields.io/badge/ACTIVITY-04%20%2F%20CONSISTENCY-080000?style=flat-square&labelColor=080000&color=FF1744"/>
 
 <br/><br/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=gokulrajed&bg_color=080000&color=FF1744&line=FF1744&point=FFFFFF&area=true&hide_border=true&custom_title=CONTRIBUTION%20ACTIVITY"/>
+<!-- CRIMSON CONTRIBUTION GRAPH -->
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=gokulrajed&bg_color=FFFFFF&color=8B0000&line=DC143C&point=B00020&area=true&area_color=FFB3B3&hide_border=true&custom_title=CRIMSON%20DEVELOPMENT%20ACTIVITY"/>
 
 <br/><br/>
 
-### `// CONTRIBUTION SNAKE`
+<!-- CRIMSON CONTRIBUTION SNAKE -->
 
-<img width="100%" src="https://raw.githubusercontent.com/gokulrajed/gokulrajed/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake"/>
+### `// CRIMSON CONTRIBUTION SNAKE`
+
+<img width="100%" src="https://raw.githubusercontent.com/gokulrajed/gokulrajed/output/github-contribution-grid-snake.svg" alt="Crimson Contribution Snake"/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/CONTRIBUTIONS-POWERED%20BY%20CODE-FFFFFF?style=for-the-badge&labelColor=FFFFFF&color=DC143C"/>
 
 </div>
 
@@ -184,12 +207,13 @@ status: Always Learning
 
 ## ◈ 05 — DEVELOPER EVOLUTION
 
-<img src="https://img.shields.io/badge/ROADMAP-05%20%2F%20EVOLUTION-080000?style=flat-square&color=FF1744"/>
+<img src="https://img.shields.io/badge/ROADMAP-05%20%2F%20EVOLUTION-080000?style=flat-square&labelColor=080000&color=FF1744"/>
 
 </div>
 
 <table>
 <tr>
+
 <td align="center" width="20%">
 
 ### 01
@@ -199,6 +223,7 @@ status: Always Learning
 <sub>Explore ideas</sub>
 
 </td>
+
 <td align="center" width="20%">
 
 ### 02
@@ -208,6 +233,7 @@ status: Always Learning
 <sub>Gain knowledge</sub>
 
 </td>
+
 <td align="center" width="20%">
 
 ### 03
@@ -217,6 +243,7 @@ status: Always Learning
 <sub>Create projects</sub>
 
 </td>
+
 <td align="center" width="20%">
 
 ### 04
@@ -226,6 +253,7 @@ status: Always Learning
 <sub>Think differently</sub>
 
 </td>
+
 <td align="center" width="20%">
 
 ### 05
@@ -235,6 +263,7 @@ status: Always Learning
 <sub>Improve constantly</sub>
 
 </td>
+
 </tr>
 </table>
 
@@ -252,7 +281,7 @@ status: Always Learning
 
 ## ◈ 06 — CONNECTION NETWORK
 
-<img src="https://img.shields.io/badge/NETWORK-06%20%2F%20CONNECT-080000?style=flat-square&color=FF1744"/>
+<img src="https://img.shields.io/badge/NETWORK-06%20%2F%20CONNECT-080000?style=flat-square&labelColor=080000&color=FF1744"/>
 
 <br/><br/>
 
@@ -289,7 +318,9 @@ status: Always Learning
 <br/><br/>
 
 <img src="https://img.shields.io/badge/THINK-DIFFERENTLY-080000?style=for-the-badge&color=8B0000"/>
+
 <img src="https://img.shields.io/badge/BUILD-INTELLIGENTLY-080000?style=for-the-badge&color=B00032"/>
+
 <img src="https://img.shields.io/badge/EVOLVE-ENDLESSLY-080000?style=for-the-badge&color=FF1744"/>
 
 <br/><br/>
