@@ -1,18 +1,22 @@
 
 <!-- ====================================================== -->
 <!-- CRIMSON NEXUS // ELITE DEVELOPER PROFILE               -->
-<!-- WHITE / CRIMSON / BLACK                                -->
+<!-- CYBERPUNK EDITION // WHITE / CRIMSON / BLACK           -->
 <!-- ====================================================== -->
 
-<!-- 01 // ANIMATED GRAPHICAL HERO -->
+<!-- 01 // CUSTOM CYBERPUNK GRAPHICAL HERO -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=320&color=0:050000,20:240000,45:700014,75:D00032,100:FF1744&text=GOKUL%20RAJ%20E.D.&fontColor=FFFFFF&fontSize=62&fontAlignY=35&desc=THE%20DIGITAL%20ARCHITECT&descSize=25&descColor=FF1744&descAlignY=55&stroke=FF1744&strokeWidth=2&animation=fadeIn"/>
+<img
+  width="100%"
+  src="./assets/crimson-cyberpunk-header.png"
+  alt="Gokul Raj E.D. Cyberpunk Developer Header"
+/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=900&size=27&duration=2500&pause=1000&color=FF1744&center=true&vCenter=true&width=900&height=65&lines=THE+DIGITAL+ARCHITECT.;FULL+STACK+DEVELOPER." />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=900&size=27&duration=2500&pause=1000&color=FF1744&center=true&vCenter=true&width=900&height=65&lines=THE+DIGITAL+ARCHITECT.;FULL+STACK+DEVELOPER.;TECHNOLOGY+EXPLORER."/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=16&duration=2200&pause=700&color=FFFFFF&center=true&vCenter=true&width=850&height=40&lines=ENGINEERING+THE+FUTURE.;BUILDING+BEYOND+BOUNDARIES.;ARTIFICIAL+INTELLIGENCE+EXPLORER.;TURNING+IDEAS+INTO+REALITY."/>
 
