@@ -10,7 +10,7 @@
 
 <img
   width="100%"
-  src="./assets/crimson-cyberpunk-header.png"
+  src="./assets/Cyberpunk Developer_ Dream, Code, Innovate.png"
   alt="Gokul Raj E.D. Cyberpunk Developer Header"
 />
 
