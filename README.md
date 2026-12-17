@@ -10,7 +10,7 @@
 
 <img
   width="100%"
-  src="./assets/Cyberpunk Developer_ Dream, Code, Innovate.png"
+  src="./assets/Cyberpunk%20Developer_%20Dream,%20Code,%20Innovate.png"
   alt="Gokul Raj E.D. Cyberpunk Developer Header"
 />
 
@@ -48,62 +48,194 @@
 
 <img src="https://img.shields.io/badge/IDENTITY-01%20%2F%20DEVELOPER-080000?style=flat-square&labelColor=080000&color=FF1744"/>
 
+<br/>
+
+### `THE MIND BEHIND THE MACHINES`
+
+<sub>A DEVELOPER PROFILE // PERSONAL IDENTITY // DIGITAL VISION</sub>
+
 </div>
+
+<br/>
+
+<!-- 01.01 // PERSONAL IDENTITY -->
 
 <table>
 <tr>
-<td width="58%" valign="top">
+<td width="60%" valign="top">
 
-### `> WHOAMI`
+###  DEVELOPER IDENTITY`
 
-I'm **Gokul Raj E.D.**, a developer passionate about technology, creative problem-solving, and building meaningful digital experiences.
+# Gokul Raj E.D.
 
-I enjoy exploring new technologies, experimenting with ideas, and transforming concepts into practical solutions.
+**FULL STACK DEVELOPER | TECH EXPLORER**
 
-**My philosophy:**
+I am a technology enthusiast driven by curiosity, creativity, and the desire to build meaningful digital experiences.
 
-> Don't just follow technology. Explore it. Understand it. Create with it.
+My journey revolves around understanding how technology works, exploring emerging innovations, and transforming ideas into practical solutions.
 
-- Exploring Full Stack Development.
-- Interested in Artificial Intelligence.
-- Learning emerging technologies.
-- Building creative digital projects.
-- Constantly improving my skills.
+I believe development is more than writing code. It is about solving problems, thinking creatively, and continuously evolving.
+
+<br/>
+
+**CORE IDENTITY**
+
+- Developer by passion.
+- Explorer by curiosity.
+- Problem solver by mindset.
+- Innovator through experimentation.
 
 </td>
 
-<td width="42%" valign="top">
+<td width="40%" valign="top">
+<br/><br/>
 
-### `> DEVELOPER.SYS`
 
-```yaml
-name: Gokul Raj E.D.
+###  DEVELOPER PROFILE`
 
-role: Full Stack Developer
+<img width="100%" src="https://github-readme-stats.vercel.app/api?username=gokulrajed&show_icons=true&hide_border=true&bg_color=080000&title_color=FF1744&text_color=FFFFFF&icon_color=FF1744&ring_color=FF1744&hide=issues"/>
 
-identity:
-  - The Digital Architect
-  - Full Stack Developer
+<br/>
 
-interests:
-  - Artificial Intelligence
-  - Web Development
-  - Innovation
-  - Technology
+<img src="https://img.shields.io/badge/ROLE-FULL_STACK_DEVELOPER-100008?style=for-the-badge&labelColor=100008&color=DC143C"/>
 
-mindset:
-  - Think
-  - Build
-  - Evolve
+<img src="https://img.shields.io/badge/MINDSET-CONTINUOUS_LEARNING-100008?style=for-the-badge&labelColor=100008&color=B00032"/>
 
-mission: Create the extraordinary
-
-status: Always Learning
-```
+<img src="https://img.shields.io/badge/FOCUS-TECHNOLOGY-100008?style=for-the-badge&labelColor=100008&color=8B0000"/>
 
 </td>
 </tr>
 </table>
+
+<br/>
+
+<!-- 01.03 // TECHNICAL INTERESTS -->
+
+<div align="center">
+
+### `01.03 // AREAS OF INTEREST`
+
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**01 — FULL STACK DEVELOPMENT**
+
+Building modern web experiences and exploring both frontend and backend technologies.
+
+</td>
+<td width="50%" valign="top">
+
+**02 — ARTIFICIAL INTELLIGENCE**
+
+Exploring intelligent systems, AI applications, and emerging possibilities.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**03 — SOFTWARE ENGINEERING**
+
+Understanding programming concepts, logical thinking, and practical problem-solving.
+
+</td>
+<td width="50%" valign="top">
+
+**04 — EMERGING TECHNOLOGY**
+
+Discovering new tools, innovative ideas, and technologies shaping the future.
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<!-- 01.04 // WORKING PHILOSOPHY -->
+
+<div align="center">
+
+### `01.04 // THE DEVELOPER PHILOSOPHY`
+
+</div>
+
+<table>
+<tr>
+<td align="center" width="25%">
+
+### 01
+
+**THINK**
+
+<sub>Question everything.</sub>
+
+</td>
+<td align="center" width="25%">
+
+### 02
+
+**EXPLORE**
+
+<sub>Discover possibilities.</sub>
+
+</td>
+<td align="center" width="25%">
+
+### 03
+
+**CREATE**
+
+<sub>Turn ideas into reality.</sub>
+
+</td>
+<td align="center" width="25%">
+
+### 04
+
+**EVOLVE**
+
+<sub>Never stop improving.</sub>
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<!-- 01.05 // CURRENT MISSION -->
+
+<div align="center">
+
+### `01.05 // CURRENT MISSION`
+
+<img src="https://img.shields.io/badge/MISSION-ENGINEER_THE_FUTURE-080000?style=for-the-badge&labelColor=080000&color=FF1744"/>
+
+<br/><br/>
+
+| OBJECTIVE | DIRECTION |
+|:---|:---|
+| Development | Strengthen full stack skills |
+| Intelligence | Explore artificial intelligence |
+| Innovation | Experiment with new technologies |
+| Engineering | Build practical projects |
+| Growth | Learn and improve continuously |
+
+<br/>
+
+### `01.06 // PERSONAL VISION`
+
+> Dream beyond limitations.  
+> Code with purpose.  
+> Innovate without boundaries.
+
+<br/>
+
+<sub>NOT JUST WRITING CODE — BUILDING POSSIBILITIES.</sub>
+
+</div>
 
 ---
 
@@ -161,15 +293,15 @@ status: Always Learning
 
 <!-- GITHUB STATISTICS -->
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=gokulrajed&show_icons=true&hide_border=true&bg_color=FFFFFF&title_color=DC143C&text_color=333333&icon_color=DC143C&ring_color=DC143C"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=gokulrajed&show_icons=true&hide_border=true&bg_color=080000&title_color=FF1744&text_color=FFFFFF&icon_color=FF1744&ring_color=FF1744"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gokulrajed&layout=compact&hide_border=true&bg_color=FFFFFF&title_color=DC143C&text_color=333333"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gokulrajed&layout=compact&hide_border=true&bg_color=080000&title_color=FF1744&text_color=FFFFFF"/>
 
 <br/><br/>
 
 <!-- CRIMSON STREAK STATISTICS -->
 
-<img width="85%" src="https://streak-stats.demolab.com?user=gokulrajed&hide_border=true&background=FFFFFF&ring=DC143C&fire=B00020&currStreakLabel=DC143C&sideLabels=B00020&currStreakNum=8B0000&sideNums=8B0000&dates=555555&stroke=DC143C"/>
+<img width="85%" src="https://streak-stats.demolab.com?user=gokulrajed&hide_border=true&background=080000&ring=FF1744&fire=FF1744&currStreakLabel=FF1744&sideLabels=FF1744&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=AAAAAA&stroke=DC143C"/>
 
 </div>
 
@@ -187,7 +319,7 @@ status: Always Learning
 
 <!-- CRIMSON CONTRIBUTION GRAPH -->
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=gokulrajed&bg_color=FFFFFF&color=8B0000&line=DC143C&point=B00020&area=true&area_color=FFB3B3&hide_border=true&custom_title=CRIMSON%20DEVELOPMENT%20ACTIVITY"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=gokulrajed&bg_color=080000&color=FFFFFF&line=FF1744&point=FFFFFF&area=true&area_color=8B0000&hide_border=true&custom_title=CRIMSON%20DEVELOPMENT%20ACTIVITY"/>
 
 <br/><br/>
 
