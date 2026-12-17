@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <!-- ====================================================== -->
@@ -157,19 +156,20 @@
 
 <br/><br/>
 
-<!-- CRIMSON CONTRIBUTION STREAK -->
-
 <h3><font color="#FF1744">◈ CONTRIBUTION STREAK</font></h3>
 
 <img
   width="85%"
-  src="https://streak-stats.demolab.com?user=gokulrajed&theme=default&hide_border=true&background=FFFFFF&ring=FF1744&fire=FF1744&currStreakLabel=FF1744&sideLabels=080000&currStreakNum=FF1744&sideNums=FF1744&dates=555555&stroke=FF1744"
-  alt="Crimson GitHub contribution streak"
+  src="https://streak-stats.demolab.com?user=gokulrajed&theme=dark&hide_border=true&background=080000&ring=FF1744&fire=FF1744&currStreakLabel=FF1744&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=AAAAAA"
+  alt="GitHub contribution streak"
 />
+
+<br/>
+
 
 <br/><br/>
 
-<!-- 07 // CRIMSON CONTRIBUTION SNAKE -->
+<!-- 05 // CRIMSON CONTRIBUTION SNAKE -->
 
 <h2><font color="#FF1744">◈ 05 — CONTRIBUTION SNAKE</font></h2>
 
@@ -182,59 +182,37 @@
 
 <img
   width="100%"
-  src="https://raw.githubusercontent.com/gokulrajed/gokulrajed/output/github-contribution-grid-snake.svg"
-  alt="Crimson GitHub contribution snake on white background"
+  src="https://raw.githubusercontent.com/gokulrajed/gokulrajed/output/github-contribution-grid-snake-dark.svg"
+  alt="Crimson GitHub contribution snake"
 />
 
 <br/><br/>
 
-<!-- 08 // CONNECTION NETWORK -->
+<br/><br/>
+
+<!-- 06 // CONNECTION NETWORK -->
 
 <h2><font color="#FF1744">◈ 06 — CONNECTION NETWORK</font></h2>
 
-<!-- GITHUB -->
+<a href="https://github.com/gokulrajed">
+  <img src="https://img.shields.io/badge/GITHUB-080000?style=for-the-badge&logo=github&logoColor=FF1744"/>
+</a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/">
+    <img src="https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=8B0000" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="mailto:YOUR-GMAIL@gmail.com">
+    <img src="https://img.shields.io/badge/GMAIL-000000?style=for-the-badge&logo=gmail&logoColor=white&labelColor=8B0000" />
+  </a>
+</p>
 
 <a href="https://github.com/gokulrajed">
-  <img
-    src="https://img.shields.io/badge/GITHUB-080000?style=for-the-badge&logo=github&logoColor=FF1744"
-    alt="GitHub"
-/>
+  <img src="https://img.shields.io/badge/EXPLORE_MY_REPOSITORIES-FF1744?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-&nbsp;
-
-<!-- LINKEDIN -->
-
-<a href="https://www.linkedin.com/in/gokul-raj-e-d-a2230a423?utm_source=share_via&utm_content=profile&utm_medium=member_ios">
-  <img
-    src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"
-    alt="LinkedIn"
-/>
-</a>
-
-&nbsp;
-
-<!-- GMAIL -->
-
-<a href="mailto:gokulrajdeepaed@gmail.com">
-  <img
-    src="https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white"
-    alt="Gmail"
-/>
-</a>
-
-<br/><br/>
-
-<a href="https://github.com/gokulrajed">
-  <img
-    src="https://img.shields.io/badge/EXPLORE_MY_REPOSITORIES-FF1744?style=for-the-badge&logo=github&logoColor=white"
-    alt="Explore my repositories"
-/>
-</a>
-
-<br/><br/>
-
-<!-- 09 // FINAL TRANSMISSION -->
+</p>
+<!-- 11 // FINAL TRANSMISSION -->
 
 <h2><font color="#FF1744">◈ 07 — FINAL TRANSMISSION</font></h2>
 
@@ -242,13 +220,10 @@
   src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=16&duration=3000&pause=1000&color=FF1744&center=true&vCenter=true&width=650&lines=THANKS+FOR+VISITING+MY+PROFILE;DREAM+BIG.+CODE+SMART.;THE+NEXT+CHAPTER+STARTS+NOW."
   alt="Final animated message"
 />
-
 <br/><br/>
-
 <img
   width="100%"
   src="https://capsule-render.vercel.app/api?type=waving&height=150&color=0:080000,35:300000,70:8B0000,100:FF1744&section=footer"
   alt="Crimson Matrix footer"
 />
-
 </div>
