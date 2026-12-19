@@ -1,48 +1,41 @@
+
 <div align="center">
 
 <!-- ====================================================== -->
-<!-- CRIMSON NEXUS // ELITE DEVELOPER PROFILE               -->
-<!-- BLACK / CRIMSON / WHITE                                -->
+<!-- CRIMSON MATRIX // DEVELOPER PROFILE                    -->
+<!-- BLACK / CRIMSON / MATRIX                                -->
 <!-- ====================================================== -->
 
-<!-- 01 // CUSTOM CYBERPUNK HERO HEADER -->
+<!-- 01 // CRIMSON MATRIX DESIGNED HEADER -->
 
 <img
   width="100%"
-  src="./assets/Cyberpunk%20Developer_%20Dream,%20Code,%20Innovate.png"
-  alt="Gokul Raj E.D. Cyberpunk Developer Header"
+  src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:000000,25:190000,50:5A0000,75:AA001E,100:FF1744&text=GOKUL%20RAJ%20E.D.&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER%20%7C%20TECHNOLOGY%20EXPLORER&descSize=15&descAlignY=58&animation=fadeIn"
+  alt="Crimson Matrix Header"
 />
 
-<br/>
-
 <img
   width="100%"
-  src="https://capsule-render.vercel.app/api?type=rect&height=5&color=0:080000,50:8B0000,100:FF1744"
+  src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:080000,50:FF1744,100:080000"
   alt="Crimson divider"
 />
 
-<!-- 02 // ANIMATED IDENTITY -->
-
-<h1>
-  <font color="#FF1744">GOKUL RAJ E.D.</font>
-</h1>
-
-<h3>◈ FULL STACK DEVELOPER &nbsp; // &nbsp; TECHNOLOGY EXPLORER ◈</h3>
+<!-- MATRIX ANIMATED IDENTITY -->
 
 <img
-  src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=2500&pause=700&color=FF1744&center=true&vCenter=true&width=650&lines=BUILDING+THE+FUTURE+WITH+CODE;DESIGNING+DIGITAL+EXPERIENCES;EXPLORING+THE+TECH+UNIVERSE;DREAM.+CODE.+INNOVATE."
-  alt="Animated typing introduction"
+  src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=2500&pause=700&color=FF1744&center=true&vCenter=true&width=700&lines=INITIALIZING+CRIMSON+MATRIX...;BUILDING+THE+FUTURE+WITH+CODE;DESIGNING+DIGITAL+EXPERIENCES;DREAM.+CODE.+INNOVATE."
+  alt="Crimson Matrix Animation"
 />
 
 <br/>
 
 <img src="https://img.shields.io/badge/STATUS-ONLINE-FF1744?style=for-the-badge&labelColor=080000"/>
 <img src="https://img.shields.io/badge/FOCUS-FULL_STACK-FFFFFF?style=for-the-badge&labelColor=080000"/>
-<img src="https://img.shields.io/badge/MODE-CREATIVE-8B0000?style=for-the-badge&labelColor=080000"/>
+<img src="https://img.shields.io/badge/MODE-CRIMSON_MATRIX-FF1744?style=for-the-badge&labelColor=080000"/>
 
 <br/><br/>
 
-<!-- 03 // PROFILE OVERVIEW -->
+<!-- 02 // PROFILE OVERVIEW -->
 
 <h2><font color="#FF1744">◈ 01 — BEHIND THE CODE</font></h2>
 
@@ -85,7 +78,7 @@
 
 <br/>
 
-<!-- 04 // CURRENT MISSION -->
+<!-- 03 // CURRENT MISSION -->
 
 <h2><font color="#FF1744">◈ 02 — CURRENT MISSION</font></h2>
 
@@ -114,7 +107,7 @@
 
 <br/>
 
-<!-- 05 // TECHNOLOGY ECOSYSTEM -->
+<!-- 04 // TECHNOLOGY ECOSYSTEM -->
 
 <h2><font color="#FF1744">◈ 03 — TECHNOLOGY ECOSYSTEM</font></h2>
 
@@ -136,7 +129,7 @@
 
 <br/>
 
-<!-- 06 // GITHUB COMMAND CENTER -->
+<!-- 05 // GITHUB COMMAND CENTER -->
 
 <h2><font color="#FF1744">◈ 04 — GITHUB COMMAND CENTER</font></h2>
 
@@ -164,17 +157,14 @@
   alt="GitHub contribution streak"
 />
 
-<br/>
-
-
 <br/><br/>
 
-<!-- 05 // CRIMSON CONTRIBUTION SNAKE -->
+<!-- 06 // CRIMSON CONTRIBUTION SNAKE -->
 
 <h2><font color="#FF1744">◈ 05 — CONTRIBUTION SNAKE</font></h2>
 
 <img
-  src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=15&duration=2500&pause=800&color=FF1744&center=true&vCenter=true&width=650&lines=TRACKING+EVERY+CONTRIBUTION;TURNING+COMMITS+INTO+MOTION;THE+SNAKE+NEVER+STOPS."
+  src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=15&duration=2500&pause=800&color=FF1744&center=true&vCenter=true&width=650&lines=TRACKING+EVERY+CONTRIBUTION;TURNING+COMMITS+INTO+MOTION;THE+SNAKE+NEVER+STOPS"
   alt="Contribution snake animation text"
 />
 
@@ -183,47 +173,54 @@
 <img
   width="100%"
   src="https://raw.githubusercontent.com/gokulrajed/gokulrajed/output/github-contribution-grid-snake-dark.svg"
-  alt="Crimson GitHub contribution snake"
+  alt="GitHub contribution snake"
 />
 
 <br/><br/>
 
-<br/><br/>
-
-<!-- 06 // CONNECTION NETWORK -->
+<!-- 07 // CONNECTION NETWORK -->
 
 <h2><font color="#FF1744">◈ 06 — CONNECTION NETWORK</font></h2>
 
 <a href="https://github.com/gokulrajed">
   <img src="https://img.shields.io/badge/GITHUB-080000?style=for-the-badge&logo=github&logoColor=FF1744"/>
 </a>
+
 <p align="center">
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/">
-    <img src="https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=8B0000" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="mailto:YOUR-GMAIL@gmail.com">
-    <img src="https://img.shields.io/badge/GMAIL-000000?style=for-the-badge&logo=gmail&logoColor=white&labelColor=8B0000" />
-  </a>
+
+<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/">
+  <img src="https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=8B0000"/>
+</a>
+
+&nbsp;&nbsp;
+
+<a href="mailto:YOUR-GMAIL@gmail.com">
+  <img src="https://img.shields.io/badge/GMAIL-000000?style=for-the-badge&logo=gmail&logoColor=white&labelColor=8B0000"/>
+</a>
+
 </p>
 
 <a href="https://github.com/gokulrajed">
   <img src="https://img.shields.io/badge/EXPLORE_MY_REPOSITORIES-FF1744?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-</p>
-<!-- 11 // FINAL TRANSMISSION -->
+<br/><br/>
+
+<!-- 08 // FINAL TRANSMISSION -->
 
 <h2><font color="#FF1744">◈ 07 — FINAL TRANSMISSION</font></h2>
 
 <img
-  src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=16&duration=3000&pause=1000&color=FF1744&center=true&vCenter=true&width=650&lines=THANKS+FOR+VISITING+MY+PROFILE;DREAM+BIG.+CODE+SMART.;THE+NEXT+CHAPTER+STARTS+NOW."
+  src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=16&duration=3000&pause=1000&color=FF1744&center=true&vCenter=true&width=650&lines=THANKS+FOR+VISITING+MY+PROFILE;DREAM+BIG.+CODE+SMART.;THE+NEXT+CHAPTER+STARTS+NOW"
   alt="Final animated message"
 />
+
 <br/><br/>
+
 <img
   width="100%"
   src="https://capsule-render.vercel.app/api?type=waving&height=150&color=0:080000,35:300000,70:8B0000,100:FF1744&section=footer"
   alt="Crimson Matrix footer"
 />
+
 </div>
