@@ -10,7 +10,7 @@
 
 <img
   width="100%"
-  src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:000000,25:190000,50:5A0000,75:AA001E,100:FF1744&text=GOKUL%20RAJ%20E.D.&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER%20%7C%20TECHNOLOGY%20EXPLORER&descSize=15&descAlignY=58&animation=fadeIn"
+  src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:000000,25:190000,50:5A0000,75:AA001E,100:FF1744&text=GOKUL%20RAJ%20E.D&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER%20%7C%20TECHNOLOGY%20EXPLORER&descSize=15&descAlignY=58&animation=fadeIn"
   alt="Crimson Matrix Header"
 />
 
