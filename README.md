@@ -191,13 +191,10 @@
 <a href="https://www.linkedin.com/in/gokul-raj-e-d-a2230a423?utm_source=share_via&utm_content=profile&utm_medium=member_ios">
   <img src="https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=8B0000"/>
 </a>
-
 &nbsp;&nbsp;
-
 <a href="mailto:gokulrajdeepaed@gmail.com">
   <img src="https://img.shields.io/badge/GMAIL-000000?style=for-the-badge&logo=gmail&logoColor=white&labelColor=8B0000"/>
 </a>
-
 </p>
 
 <a href="https://github.com/gokulrajed">
