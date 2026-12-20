@@ -23,7 +23,7 @@
 <!-- MATRIX ANIMATED IDENTITY -->
 
 <img
-  src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=2500&pause=700&color=FF1744&center=true&vCenter=true&width=700&lines=INITIALIZING+CRIMSON+MATRIX...;BUILDING+THE+FUTURE+WITH+CODE;DESIGNING+DIGITAL+EXPERIENCES;DREAM.+CODE.+INNOVATE."
+  src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=2500&pause=700&color=FF1744&center=true&vCenter=true&width=700&lines=WELCOME+TO+DIGITAL+SPACE...;BUILDING+THE+FUTURE+WITH+CODE;DESIGNING+DIGITAL+EXPERIENCES;DREAM.+CODE.+INNOVATE."
   alt="Crimson Matrix Animation"
 />
 
