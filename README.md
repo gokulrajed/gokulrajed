@@ -2,7 +2,8 @@
 <div align="center">
 
 <!-- ====================================================== -->
-<!-- CRIMSON MATRIX // DEVELOPER PROFILE                    -->
+<!-- CRIMSON MATRIX // GOKUL RAJ E.D                        -->
+<!-- BLACK / CRIMSON / WHITE                                -->
 <!-- ====================================================== -->
 
 <!-- 01 // HERO HEADER -->
@@ -193,17 +194,17 @@
 
 <img
   src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=15&duration=2500&pause=800&color=FF1744&center=true&vCenter=true&width=650&lines=TRACKING+EVERY+CONTRIBUTION;TURNING+COMMITS+INTO+MOTION;THE+SNAKE+NEVER+STOPS"
-  alt="Contribution Snake Animation"
+  alt="Contribution Snake Animation Text"
 />
 
 <br/><br/>
 
-<!-- AUTOMATICALLY GENERATED CONTRIBUTION SNAKE -->
+<!-- AUTOMATIC CRIMSON RED CONTRIBUTION SNAKE GIF -->
 
 <img
   width="100%"
-  src="https://raw.githubusercontent.com/gokulrajed/gokulrajed/output/github-contribution-grid-snake.svg"
-  alt="Animated GitHub Contribution Snake"
+  src="https://raw.githubusercontent.com/gokulrajed/gokulrajed/output/github-contribution-grid-snake-crimsonred.gif"
+  alt="Crimson Red GitHub Contribution Snake"
 />
 
 <br/><br/>
