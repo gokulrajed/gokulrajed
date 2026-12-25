@@ -5,24 +5,26 @@ on:
   schedule:
     - cron: "0 0 * * *"
   workflow_dispatch:
-
-permissions:
-  contents: write
+push:
+branches:
+   -main
 
 jobs:
   generate:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
-
+    
+permissions:
+  contents: write
+  
     steps:
       - name: Generate GitHub Contribution Snake
-        uses: Platane/snk/svg-only@v3
+        uses: Platane/snk@v3
         with:
           github_user_name: gokulrajed
           outputs: |
-            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake.gif?
 
-      - name: Publish Snake to Output Branch
+      - name: Publish Snake
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output
