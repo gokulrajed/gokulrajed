@@ -1,5 +1,5 @@
 
-name: Generate Snake
+name: Generate Crimson Matrix Snake
 
 on:
   schedule:
@@ -20,16 +20,16 @@ jobs:
     timeout-minutes: 10
 
     steps:
-      # Generate animated Crimson Red contribution snake
-      - name: Generate Crimson Matrix Snake
+      # Generate Crimson Red Contribution Snake
+      - name: Generate Crimson Snake
         uses: Platane/snk@v3
         with:
           github_user_name: gokulrajed
           outputs: |
-            dist/github-contribution-grid-snake-crimsonred.gif?color_snake=%23FF1744&color_dots=%23080000,%23190000,%235A0000,%23AA001E,%23FF1744&color_background=%23080000
+            dist/github-contribution-grid-snake-crimsonred.gif?color_snake=%23FF1744&color_dots=%23EBEDF0,%23FFC0CB,%23FF8080,%23FF1744&color_background=%23FFFFFF
 
-      # Publish generated animation to output branch
-      - name: Publish Snake to Output Branch
+      # Publish Snake to Output Branch
+      - name: Publish Crimson Snake
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output
