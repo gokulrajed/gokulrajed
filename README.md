@@ -188,6 +188,7 @@
 
 <!-- ====================================================== -->
 <!-- 06 // CRIMSON CONTRIBUTION SNAKE                       -->
+<!-- WHITE BACKGROUND / CRIMSON RED SNAKE                   -->
 <!-- ====================================================== -->
 
 <h2>◈ 05 — CONTRIBUTION SNAKE</h2>
@@ -199,12 +200,12 @@
 
 <br/><br/>
 
-<!-- AUTOMATIC CRIMSON RED CONTRIBUTION SNAKE GIF -->
+<!-- WHITE BACKGROUND CRIMSON RED SNAKE GIF -->
 
 <img
   width="100%"
   src="https://raw.githubusercontent.com/gokulrajed/gokulrajed/output/github-contribution-grid-snake-crimsonred.gif"
-  alt="Crimson Red GitHub Contribution Snake"
+  alt="Crimson Red Contribution Snake on White Background"
 />
 
 <br/><br/>
