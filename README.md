@@ -190,20 +190,17 @@
 <!-- ====================================================== -->
 
 <h2>◈ 05 — CONTRIBUTION SNAKE</h2>
-
 <img
-  src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=15&duration=2500&pause=800&color=FF1744&center=true&vCenter=true&width=650&lines=TRACKING+EVERY+CONTRIBUTION;TURNING+COMMITS+INTO+MOTION;THE+SNAKE+NEVER+STOPS"
-  alt="Contribution Snake Animation"
+  width="100%"
+src="https://raw.githubusercontent.com/gokulrajed/gokulrajed/output/github-contribution-grid-snake-crimsonred.gif?v=2"
+  alt="GitHub Contribution Snake"
 />
 
 <br/><br/>
 
-<img
-  width="100%"
-  src="https://raw.githubusercontent.com/gokulrajed/gokulrajed/output/github-contribution-grid-snake.svg"
-  alt="GitHub Contribution Snake"
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=15&duration=2500&pause=800&color=FF1744&center=true&vCenter=true&width=650&lines=TRACKING+EVERY+CONTRIBUTION;TURNING+COMMITS+INTO+MOTION;THE+SNAKE+NEVER+STOPS"
+  alt="Contribution Snake Animation"
 />
-
 <br/><br/>
 
 <!-- ====================================================== -->
