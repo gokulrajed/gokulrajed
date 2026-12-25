@@ -1,12 +1,9 @@
-
 name: Generate Crimson Matrix Snake
 
 on:
   schedule:
     - cron: "0 0 * * *"
-
   workflow_dispatch:
-
   push:
     branches:
       - main
@@ -17,19 +14,16 @@ permissions:
 jobs:
   generate:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
 
     steps:
-      # Generate Crimson Red Contribution Snake
       - name: Generate Crimson Snake
         uses: Platane/snk@v3
         with:
           github_user_name: gokulrajed
           outputs: |
-            dist/github-contribution-grid-snake-crimsonred.gif?color_snake=%23FF1744&color_dots=%23EBEDF0,%23FFC0CB,%23FF8080,%23FF1744&color_background=%23FFFFFF
+            dist/github-contribution-grid-snake-crimsonred.gif?color_snake=%23FF1744&color_dots=%23FFFFFF,%23FFE0E6,%23FF9AAD,%23FF5C7A,%23FF1744&color_background=%23FFFFFF
 
-      # Publish Snake to Output Branch
-      - name: Publish Crimson Snake
+      - name: Publish Snake
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output
