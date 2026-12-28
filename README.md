@@ -160,14 +160,6 @@
 
 <h2>◈ 04 — GITHUB COMMAND CENTER</h2>
 
-<h3>◈ GITHUB STATISTICS</h3>
-
-<img
-  width="49%"
-  src="https://github-readme-stats.vercel.app/api?username=gokulrajed&show_icons=true&hide_border=true&bg_color=080000&title_color=FF1744&icon_color=FF1744&text_color=FFFFFF&ring_color=FF1744"
-  alt="GitHub Statistics"
-/>
-
 <img
   width="49%"
   src="https://github-readme-stats.vercel.app/api/top-langs/?username=gokulrajed&layout=compact&hide_border=true&bg_color=080000&title_color=FF1744&text_color=FFFFFF"
